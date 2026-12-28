@@ -1,0 +1,1076 @@
+{
+ "order": 14978,
+ "title": "RIMEVIGIL",
+ "candidate": "/home/ops/b2_20261228_pm/14978_work/variants/generated/neg_no_overheat",
+ "verdict": "REJECT",
+ "ok": 150,
+ "total": 156,
+ "passed": false,
+ "groups": {
+  "STATIC": {
+   "ok": 17,
+   "total": 17
+  },
+  "CONTRACT": {
+   "ok": 7,
+   "total": 7
+  },
+  "BOOT": {
+   "ok": 9,
+   "total": 9
+  },
+  "CONTROLS": {
+   "ok": 7,
+   "total": 7
+  },
+  "WEAPONS": {
+   "ok": 13,
+   "total": 13
+  },
+  "HEAT": {
+   "ok": 3,
+   "total": 9
+  },
+  "DASH": {
+   "ok": 9,
+   "total": 9
+  },
+  "SURGE": {
+   "ok": 9,
+   "total": 9
+  },
+  "SCORE": {
+   "ok": 7,
+   "total": 7
+  },
+  "UPGRADES": {
+   "ok": 18,
+   "total": 18
+  },
+  "ENEMIES": {
+   "ok": 14,
+   "total": 14
+  },
+  "BOSS": {
+   "ok": 15,
+   "total": 15
+  },
+  "FLOW": {
+   "ok": 21,
+   "total": 21
+  },
+  "HARNESS": {
+   "ok": 1,
+   "total": 1
+  }
+ },
+ "godot_version": "4.8.stable.official.6b1d9928d",
+ "godot_bin": "/home/ops/tools/godot48/Godot_v4.8-stable_linux.x86_64",
+ "harness_fatal": null,
+ "harness_notes": {
+  "engine": "4.8-stable (official)",
+  "full_run": {
+   "best_combo": 16,
+   "grade": "A",
+   "hp": 59.4,
+   "kills": 158,
+   "max_hp": 150.0,
+   "score": 8872,
+   "seed": 14978,
+   "state": "victory",
+   "stats": {
+    "boss_phases": 2,
+    "damage_taken": 115.52,
+    "dashes": 54,
+    "enemy_shots": 1682,
+    "hits": 877,
+    "kills_by_kind": {
+     "archer": 25,
+     "bulwark": 11,
+     "drifter": 6,
+     "hoarfrost": 1,
+     "skitter": 87,
+     "stalker": 17,
+     "weaver": 11
+    },
+    "reloads": 54,
+    "shots": 1050,
+    "surges": 19,
+    "switch_count": 50,
+    "wave_clears": 8
+   },
+   "time": 227.07,
+   "upgrades": [
+    "overclocked_chamber",
+    "scatter_affinity",
+    "servo_kick",
+    "cryo_lattice",
+    "reinforced_plating",
+    "reinforced_plating",
+    "rail_affinity",
+    "cryo_lattice"
+   ],
+   "wave": 9,
+   "wave_name": "THE HOARFATHER"
+  },
+  "full_run_digest": "234629565aab32c0e78ee33a4774c898a8398fe9262f976a3f80b9d28bc0cb95",
+  "idle_defeat_time": 13.02,
+  "upgrade_ids": [
+   "reinforced_plating",
+   "overclocked_chamber",
+   "cryo_lattice",
+   "quickhands",
+   "servo_kick",
+   "phase_coil",
+   "ember_well",
+   "flare_core",
+   "glass_cannon",
+   "combo_engine",
+   "rail_affinity",
+   "scatter_affinity",
+   "siphon_rime"
+  ]
+ },
+ "render_skipped": true,
+ "duration_s": 3.59,
+ "harness_s": 3.43,
+ "generated_at": "2026-12-28T14:18:44.472570+00:00",
+ "checks": [
+  {
+   "group": "STATIC",
+   "name": "candidate project.godot exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "project targets Godot 4.8 + GL Compatibility + 1280x720",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "main scene is res://main.tscn",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "main.tscn exists and binds scripts/main.gd",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "core + presentation + autopilot scripts exist",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "scripts carry real implementation (core>30KB, main>40KB, autopilot>4KB)",
+   "ok": true,
+   "detail": "{'scripts/arena_core.gd': 41532, 'scripts/main.gd': 67734, 'scripts/autopilot.gd': 6847}"
+  },
+  {
+   "group": "STATIC",
+   "name": "all 16 original WAV streams are present",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "audio/PROVENANCE.txt documents original synthesis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": ">=16 WAV files are valid RIFF/WAVE",
+   "ok": true,
+   "detail": "16"
+  },
+  {
+   "group": "STATIC",
+   "name": "no network / process / shell calls in GDScript",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "all art/fonts are procedural (no raster/font/audio-other than WAV assets)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "no third-party addons / GDExtension / plugins",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "candidate project contains no test/verifier scripts of its own",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "GDScript sources are ASCII-only (system fallback font safe)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "candidate does not reference verifier/test helpers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "package docs present (README/PROBLEM/ENVIRONMENT/RIGHTS/CHANGES/HANDOFF/PLAYTEST_RUBRIC/SHA256SUMS)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "SHA256SUMS.txt lists >= 40 hashed files",
+   "ok": true,
+   "detail": "81"
+  },
+  {
+   "group": "CONTRACT",
+   "name": "core script loads and instantiates",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "CONTRACT",
+   "name": "all public methods exist",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "CONTRACT",
+   "name": "all public state fields exist",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "CONTRACT",
+   "name": "WAVE_COUNT == 9 and BOSS_HP == 2500",
+   "ok": true,
+   "detail": "9 / 2500.0"
+  },
+  {
+   "group": "CONTRACT",
+   "name": "3 weapons (pulse/scatter/lance) declared",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "CONTRACT",
+   "name": "6 frostborn types + hoarfrost boss declared",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "CONTRACT",
+   "name": ">= 13 upgrades declared",
+   "ok": true,
+   "detail": "13"
+  },
+  {
+   "group": "BOOT",
+   "name": "fresh object state is title",
+   "ok": true,
+   "detail": "title"
+  },
+  {
+   "group": "BOOT",
+   "name": "start_run -> combat / wave 1 / non-sandbox",
+   "ok": true,
+   "detail": "combat w=1"
+  },
+  {
+   "group": "BOOT",
+   "name": "wave 1 is FIRST FROST",
+   "ok": true,
+   "detail": "FIRST FROST"
+  },
+  {
+   "group": "BOOT",
+   "name": "player starts 100/100 HP at (640,410)",
+   "ok": true,
+   "detail": "(640.0, 410.0)"
+  },
+  {
+   "group": "BOOT",
+   "name": "fresh counters are zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "BOOT",
+   "name": "3 weapons start at 24/6/4 with pulse selected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "BOOT",
+   "name": "weapons carry the documented specs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "BOOT",
+   "name": "first simulation step spawns wave-1 enemies",
+   "ok": true,
+   "detail": "enemies=4 queue=5"
+  },
+  {
+   "group": "BOOT",
+   "name": "level geometry is the documented 1244x684 arena",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "CONTROLS",
+   "name": "debug_sandbox clears the wave director",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "CONTROLS",
+   "name": "walk speed 252 px/s (0.5s -> ~126px)",
+   "ok": true,
+   "detail": "dx=126.00"
+  },
+  {
+   "group": "CONTROLS",
+   "name": "diagonal input is normalised",
+   "ok": true,
+   "detail": "len=126.00"
+  },
+  {
+   "group": "CONTROLS",
+   "name": "player is clamped inside the arena border",
+   "ok": true,
+   "detail": "(33.0, 33.0)"
+  },
+  {
+   "group": "CONTROLS",
+   "name": "idle input keeps the player still",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "CONTROLS",
+   "name": "aim point steers the shot (speed 940 toward the crosshair)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "CONTROLS",
+   "name": "player facing follows the aim point",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "WEAPONS",
+   "name": "PULSE shot: 1 bullet, mag 24->23, +3.2 heat",
+   "ok": true,
+   "detail": "bul=1 mag=23 heat=3.20"
+  },
+  {
+   "group": "WEAPONS",
+   "name": "PULSE cadence ~8.3/s (7..9 in one second)",
+   "ok": true,
+   "detail": "shots=7"
+  },
+  {
+   "group": "WEAPONS",
+   "name": "firing the magazine dry starts an automatic reload",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "WEAPONS",
+   "name": "PULSE reload finishes at 24 rounds after 1.10s",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "WEAPONS",
+   "name": "PULSE fire cooldown is 0.12s (not 3 shots in 3 frames)",
+   "ok": true,
+   "detail": "shots=1"
+  },
+  {
+   "group": "WEAPONS",
+   "name": "manual reload starts with R and costs reload_t>1.0",
+   "ok": true,
+   "detail": "reload_t=1.08"
+  },
+  {
+   "group": "WEAPONS",
+   "name": "manual reload completes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "WEAPONS",
+   "name": "switch_to=1 brings SCATTER COIL up",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "WEAPONS",
+   "name": "stowed magazine is preserved",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "WEAPONS",
+   "name": "switch lock: an immediate second switch is ignored",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "WEAPONS",
+   "name": "switch back to PULSE after the 0.16s lock",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "WEAPONS",
+   "name": "SCATTER COIL fires 5 pellets and costs 17 heat",
+   "ok": true,
+   "detail": "bullets=5 heat=17.00"
+  },
+  {
+   "group": "WEAPONS",
+   "name": "LANCE RAIL pierces two lined-up dummies for 46 each",
+   "ok": true,
+   "detail": "[54.0, 54.0]"
+  },
+  {
+   "group": "HEAT",
+   "name": "holding fire triggers OVERHEAT at heat 100",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "group": "HEAT",
+   "name": "from heat 90 the fourth shot (102.8) overheats",
+   "ok": false,
+   "detail": "shots=15"
+  },
+  {
+   "group": "HEAT",
+   "name": "overheat starts a ~2.0s lock and pins heat near 100",
+   "ok": false,
+   "detail": "heat=99.00 lock=0.000"
+  },
+  {
+   "group": "HEAT",
+   "name": "no shot may be fired during the overheat lock",
+   "ok": false,
+   "detail": "mag 9 -> 3"
+  },
+  {
+   "group": "HEAT",
+   "name": "after the lock: overheated=false, heat=0",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "group": "HEAT",
+   "name": "firing is possible again after venting",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "HEAT",
+   "name": "passive cooling ~24/s after a 0.3s delay",
+   "ok": true,
+   "detail": "16.0 -> 0.0"
+  },
+  {
+   "group": "HEAT",
+   "name": "heat stays within 0..100",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "HEAT",
+   "name": "cold-start full-auto PULSE overheats on shot 38 (24 + reload cooling + 14)",
+   "ok": false,
+   "detail": "shots=61"
+  },
+  {
+   "group": "DASH",
+   "name": "an enemy bullet injected at the player deals 30 damage",
+   "ok": true,
+   "detail": "hp=70.0"
+  },
+  {
+   "group": "DASH",
+   "name": "a hit grants ~0.5s of i-frames",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "DASH",
+   "name": "a second bullet during i-frames does nothing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "DASH",
+   "name": "damage applies again after i-frames expire",
+   "ok": true,
+   "detail": "hp=60.0"
+  },
+  {
+   "group": "DASH",
+   "name": "dash starts, moves >14px in one tick, enters dash state",
+   "ok": true,
+   "detail": "dx=18.5"
+  },
+  {
+   "group": "DASH",
+   "name": "dash cooldown is armed at 1.25s",
+   "ok": true,
+   "detail": "1.250"
+  },
+  {
+   "group": "DASH",
+   "name": "dash i-frames ignore a point-blank bullet",
+   "ok": true,
+   "detail": "hp=100.0"
+  },
+  {
+   "group": "DASH",
+   "name": "a second dash inside the cooldown is refused",
+   "ok": true,
+   "detail": "cd=1.00"
+  },
+  {
+   "group": "DASH",
+   "name": "after ~1.25s the dash is ready again",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "SURGE",
+   "name": "surge spends all 100 entropy and counts one use",
+   "ok": true,
+   "detail": "energy=0.0 surges=1"
+  },
+  {
+   "group": "SURGE",
+   "name": "surge deals 70 damage to a dummy 90px away",
+   "ok": true,
+   "detail": "hp=230.0"
+  },
+  {
+   "group": "SURGE",
+   "name": "surge does not reach a dummy 250px away",
+   "ok": true,
+   "detail": "hp=300.0"
+  },
+  {
+   "group": "SURGE",
+   "name": "surge clears enemy bullets inside 260px only",
+   "ok": true,
+   "detail": "ebullets=1"
+  },
+  {
+   "group": "SURGE",
+   "name": "surge grants 4.0s FLARE",
+   "ok": true,
+   "detail": "flare=3.98"
+  },
+  {
+   "group": "SURGE",
+   "name": "surge vents all heat and cancels overheat",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "SURGE",
+   "name": "FLARE shortens the fire cooldown by 20% (0.096 - dt)",
+   "ok": true,
+   "detail": "cd=0.0793"
+  },
+  {
+   "group": "SURGE",
+   "name": "FLARE raises PULSE damage 9 -> 13.5",
+   "ok": true,
+   "detail": "loss=13.50"
+  },
+  {
+   "group": "SURGE",
+   "name": "a PULSE hit grants 1.6 entropy",
+   "ok": true,
+   "detail": "energy=1.600"
+  },
+  {
+   "group": "SCORE",
+   "name": "first skitter kill: score round(10*1.1)=11, combo 1",
+   "ok": true,
+   "detail": "score=11 combo=1"
+  },
+  {
+   "group": "SCORE",
+   "name": "the combo timer is refilled to a 3.0s window",
+   "ok": true,
+   "detail": "combo_t=2.72"
+  },
+  {
+   "group": "SCORE",
+   "name": "a kill pays 4 entropy (plus hit energy)",
+   "ok": true,
+   "detail": "energy=5.68"
+  },
+  {
+   "group": "SCORE",
+   "name": "second kill: combo 2, score 11+12=23",
+   "ok": true,
+   "detail": "score=23 combo=2"
+  },
+  {
+   "group": "SCORE",
+   "name": "best_combo tracks the peak",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "SCORE",
+   "name": "combo lapses after 3.0s without a kill",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "SCORE",
+   "name": "first archer kill scores round(15*1.1)=17",
+   "ok": true,
+   "detail": "score=17"
+  },
+  {
+   "group": "UPGRADES",
+   "name": "13 upgrade ids are unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "unknown upgrade id is refused",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "reinforced_plating: 100 -> 125 max HP and heals 25",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "overclocked_chamber: +16% damage per stack, stacks twice",
+   "ok": true,
+   "detail": "10.440 -> 12.110"
+  },
+  {
+   "group": "UPGRADES",
+   "name": "a third stack is refused (max 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "cryo_lattice: heat per shot -20% (all weapons)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "quickhands: reload -24% (all weapons)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "servo_kick: move speed +12%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "phase_coil: dash cooldown 1.25 -> 0.975s",
+   "ok": true,
+   "detail": "0.975"
+  },
+  {
+   "group": "UPGRADES",
+   "name": "ember_well: energy gain +35% (hit 1.6 -> 2.16)",
+   "ok": true,
+   "detail": "energy=2.160"
+  },
+  {
+   "group": "UPGRADES",
+   "name": "flare_core: surge +25% radius & damage, FLARE 5.0s",
+   "ok": true,
+   "detail": "hp=212.5 flare=4.98"
+  },
+  {
+   "group": "UPGRADES",
+   "name": "glass_cannon: damage +40%, max HP 100 -> 80",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "combo_engine: combo window 3.0 -> 3.8s",
+   "ok": true,
+   "detail": "combo_t=3.58"
+  },
+  {
+   "group": "UPGRADES",
+   "name": "rail_affinity: LANCE only +30% (46 -> 59.8)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "scatter_affinity: SCATTER pellets 5 -> 7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "siphon_rime: a kill restores 1.5 HP",
+   "ok": true,
+   "detail": "hp=51.50"
+  },
+  {
+   "group": "UPGRADES",
+   "name": "successful apply_upgrade records the id and count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "UPGRADES",
+   "name": "upgrade_info returns name/tag/desc for any declared id",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ENEMIES",
+   "name": "skitter (melee swarmer) closes >=70px in 1.2s",
+   "ok": true,
+   "detail": "300 -> 156"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "skitter contact damages the player",
+   "ok": true,
+   "detail": "hp=100.0 dmg=36.0"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "archer kites: retreats beyond 235px from 170px",
+   "ok": true,
+   "detail": "dist=251"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "archer telegraphs then fires at the player",
+   "ok": true,
+   "detail": "shots=1 aimed=true"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "bulwark is slow (<=~115px advance in 2s)",
+   "ok": true,
+   "detail": "dist=316"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "bulwark slam releases a 10-bolt radial ring",
+   "ok": true,
+   "detail": "shots=10 dirs=9"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "weaver drops a frost zone on the player",
+   "ok": true,
+   "detail": "zones=1"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "frost zone slows movement to ~0.55x",
+   "ok": true,
+   "detail": "moved=41.6 (normal 75.6)"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "weaver fires a 3-bolt fan (~2.4s cadence)",
+   "ok": true,
+   "detail": "shots=3"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "drifter self-destructs into a 10-bolt ring (not a scored kill)",
+   "ok": true,
+   "detail": "enemies=0 kills=0 shots=10"
+  },
+  {
+   "group": "ENEMIES",
+   "name": "killing a drifter before its fuse cancels the explosion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ENEMIES",
+   "name": "stalker teleports (single-tick jump >45px)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ENEMIES",
+   "name": "stalker then lunges in a fast straight line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "ENEMIES",
+   "name": "stalker is melee-only (no projectiles)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "BOSS",
+   "name": "debug_spawn('hoarfrost') creates the boss at phase 1, 2500 HP",
+   "ok": true,
+   "detail": "hp=2500.0"
+  },
+  {
+   "group": "BOSS",
+   "name": "phase 1 opens with an aimed 5-bolt fan within 4s",
+   "ok": true,
+   "detail": "shots=15"
+  },
+  {
+   "group": "BOSS",
+   "name": "phase 1 summons adds (enemies >= 3)",
+   "ok": true,
+   "detail": "enemies=5"
+  },
+  {
+   "group": "BOSS",
+   "name": "65% HP -> phase 2 with a 0.95s shift shield",
+   "ok": true,
+   "detail": "phase=2 inv=0.93333333333333"
+  },
+  {
+   "group": "BOSS",
+   "name": "phase shift emits a radial ring (>=14 bolts)",
+   "ok": true,
+   "detail": "ebullets=14"
+  },
+  {
+   "group": "BOSS",
+   "name": "phase 2 sustains its double spiral + rings + fan (>22 bolts / 2s)",
+   "ok": true,
+   "detail": "shots=27"
+  },
+  {
+   "group": "BOSS",
+   "name": "32% HP -> phase 3 with a shift shield",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "BOSS",
+   "name": "phase 3 shift emits a 20-bolt ring",
+   "ok": true,
+   "detail": "ebullets=20"
+  },
+  {
+   "group": "BOSS",
+   "name": "phase 3 fires faster than phase 2",
+   "ok": true,
+   "detail": "p2=27 p3=69 per 2s"
+  },
+  {
+   "group": "BOSS",
+   "name": "boss death in a real run -> state victory",
+   "ok": true,
+   "detail": "victory"
+  },
+  {
+   "group": "BOSS",
+   "name": "victory exposes a letter grade S/A/B/C",
+   "ok": true,
+   "detail": "C"
+  },
+  {
+   "group": "BOSS",
+   "name": "boss kill is counted in kills_by_kind",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "BOSS",
+   "name": "result_summary carries state/score/grade/stats/time",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "BOSS",
+   "name": "start_run after victory resets a clean run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "BOSS",
+   "name": "sandbox boss kill does NOT switch to victory",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "FLOW",
+   "name": "verifier pilot clears wave 1 into the upgrade screen",
+   "ok": true,
+   "detail": "state=upgrade wave=1 t=12.1"
+  },
+  {
+   "group": "FLOW",
+   "name": "the upgrade offer has 3 distinct valid ids",
+   "ok": true,
+   "detail": "[\"phase_coil\", \"overclocked_chamber\", \"flare_core\"]"
+  },
+  {
+   "group": "FLOW",
+   "name": "wave clear awards bonus score and +1 wave_clears",
+   "ok": true,
+   "detail": "score=245"
+  },
+  {
+   "group": "FLOW",
+   "name": "choose_upgrade starts wave 2 and records the pick",
+   "ok": true,
+   "detail": "picked=overclocked_chamber"
+  },
+  {
+   "group": "FLOW",
+   "name": "choose_upgrade is refused outside the upgrade state",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "FLOW",
+   "name": "verifier pilot completes the full run -> VICTORY",
+   "ok": true,
+   "detail": "state=victory wave=9 hp=59.4 t=227.1"
+  },
+  {
+   "group": "FLOW",
+   "name": "victory happens on wave 9 with the Hoarfrost dead",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "FLOW",
+   "name": "8 wave clears, 8 upgrades, 2 boss phases",
+   "ok": true,
+   "detail": "clears=8 upgrades=8 phases=2"
+  },
+  {
+   "group": "FLOW",
+   "name": "full run shows real play: kills > 100, score > 0, HP > 0, time > 60s",
+   "ok": true,
+   "detail": "kills=158 score=8872 hp=59.4 t=227.1"
+  },
+  {
+   "group": "FLOW",
+   "name": "full run exercised every weapon, surge, dash and reload",
+   "ok": true,
+   "detail": "stats={ \"shots\": 1050, \"hits\": 877, \"enemy_shots\": 1682, \"damage_taken\": 115.52, \"dashes\": 54, \"surges\": 19, \"reloads\": 54, \"wave_clears\": 8, \"boss_phases\": 2, \"kills_by_kind\": { \"skitter\": 87, \"archer\": 25, \"stalker\": 17, \"bulwark\": 11, \"drifter\": 6, \"weaver\": 11, \"hoarfrost\": 1 }, \"switch_count\": 50 }"
+  },
+  {
+   "group": "FLOW",
+   "name": "full run grade is consistent with result_summary",
+   "ok": true,
+   "detail": "A"
+  },
+  {
+   "group": "FLOW",
+   "name": "full run defeated all six regular archetypes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "FLOW",
+   "name": "same seed + same pilot inputs -> identical 15s digest (length 64)",
+   "ok": true,
+   "detail": "dd16c0f70537 vs dd16c0f70537"
+  },
+  {
+   "group": "FLOW",
+   "name": "start_run after victory replays the identical 15s prefix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "FLOW",
+   "name": "a player who gives no input is defeated",
+   "ok": true,
+   "detail": "state=defeat t=13.0"
+  },
+  {
+   "group": "FLOW",
+   "name": "idle defeat: zero kills, still wave 1, <65s, HP 0",
+   "ok": true,
+   "detail": "t=13.0"
+  },
+  {
+   "group": "FLOW",
+   "name": "start_run after defeat gives a clean run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "FLOW",
+   "name": "digest is stable and 64 hex chars",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "FLOW",
+   "name": "take_events returns a non-empty array and drains the queue",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "FLOW",
+   "name": "goto_title returns to the title state",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "FLOW",
+   "name": "wave_total() == 9, active_enemy_count() sane",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "HARNESS",
+   "name": "harness completed without a fatal contract error",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

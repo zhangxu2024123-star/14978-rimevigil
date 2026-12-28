@@ -1,0 +1,21 @@
+RIMEVIGIL 14978 verifier -> candidate=/home/ops/b2_20261228_pm/14978_work/variants/generated/neg_no_combo_bonus
+godot: 4.8.stable.official.6b1d9928d
+  group STATIC     17 /  17 ok
+  group CONTRACT    7 /   7 ok
+  group BOOT        9 /   9 ok
+  group CONTROLS    7 /   7 ok
+  group WEAPONS    13 /  13 ok
+  group HEAT        9 /   9 ok
+  group DASH        9 /   9 ok
+  group SURGE       9 /   9 ok
+  group SCORE       4 /   7 ok
+  group UPGRADES   18 /  18 ok
+  group ENEMIES    14 /  14 ok
+  group BOSS       15 /  15 ok
+  group FLOW       21 /  21 ok
+  group HARNESS     1 /   1 ok
+  FAIL [SCORE] first skitter kill: score round(10*1.1)=11, combo 1 :: score=10 combo=1
+  FAIL [SCORE] second kill: combo 2, score 11+12=23 :: score=20 combo=2
+  FAIL [SCORE] first archer kill scores round(15*1.1)=17 :: score=15
+  pilot full run: victory wave=9 kills=158 score=7410 hp=59.4 time=227.07s grade=B
+VERIFY SUMMARY: 153/156 checks passed -> verdict=REJECT (STATIC 17/17,CONTRACT 7/7,BOOT 9/9,CONTROLS 7/7,WEAPONS 13/13,HEAT 9/9,DASH 9/9,SURGE 9/9,SCORE 4/7,UPGRADES 18/18,ENEMIES 14/14,BOSS 15/15,FLOW 21/21,HARNESS 1/1)

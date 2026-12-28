@@ -1,0 +1,25 @@
+RIMEVIGIL 14978 verifier -> candidate=/home/ops/b2_20261228_pm/14978_work/variants/generated/neg_no_overheat
+godot: 4.8.stable.official.6b1d9928d
+  group STATIC     17 /  17 ok
+  group CONTRACT    7 /   7 ok
+  group BOOT        9 /   9 ok
+  group CONTROLS    7 /   7 ok
+  group WEAPONS    13 /  13 ok
+  group HEAT        3 /   9 ok
+  group DASH        9 /   9 ok
+  group SURGE       9 /   9 ok
+  group SCORE       7 /   7 ok
+  group UPGRADES   18 /  18 ok
+  group ENEMIES    14 /  14 ok
+  group BOSS       15 /  15 ok
+  group FLOW       21 /  21 ok
+  group HARNESS     1 /   1 ok
+  FAIL [HEAT] holding fire triggers OVERHEAT at heat 100 :: 
+  FAIL [HEAT] from heat 90 the fourth shot (102.8) overheats :: shots=15
+  FAIL [HEAT] overheat starts a ~2.0s lock and pins heat near 100 :: heat=99.00 lock=0.000
+  FAIL [HEAT] no shot may be fired during the overheat lock :: mag 9 -> 3
+  FAIL [HEAT] after the lock: overheated=false, heat=0 :: 
+  FAIL [HEAT] cold-start full-auto PULSE overheats on shot 38 (24 + reload cooling + 14) :: shots=61
+  pilot full run: victory wave=9 kills=158 score=8872 hp=59.4 time=227.07s grade=A
+VERIFY SUMMARY: 150/156 checks passed -> verdict=REJECT (STATIC 17/17,CONTRACT 7/7,BOOT 9/9,CONTROLS 7/7,WEAPONS 13/13,HEAT 3/9,DASH 9/9,SURGE 9/9,SCORE 7/7,UPGRADES 18/18,ENEMIES 14/14,BOSS 15/15,FLOW 21/21,HARNESS 1/1)
+

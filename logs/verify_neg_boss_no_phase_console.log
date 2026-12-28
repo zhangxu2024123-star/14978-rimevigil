@@ -1,0 +1,26 @@
+RIMEVIGIL 14978 verifier -> candidate=/home/ops/b2_20261228_pm/14978_work/variants/generated/neg_boss_no_phase
+godot: 4.8.stable.official.6b1d9928d
+  group STATIC     17 /  17 ok
+  group CONTRACT    7 /   7 ok
+  group BOOT        9 /   9 ok
+  group CONTROLS    7 /   7 ok
+  group WEAPONS    13 /  13 ok
+  group HEAT        9 /   9 ok
+  group DASH        9 /   9 ok
+  group SURGE       9 /   9 ok
+  group SCORE       7 /   7 ok
+  group UPGRADES   18 /  18 ok
+  group ENEMIES    14 /  14 ok
+  group BOSS        9 /  15 ok
+  group FLOW       20 /  21 ok
+  group HARNESS     1 /   1 ok
+  FAIL [BOSS] 65% HP -> phase 2 with a 0.95s shift shield :: phase=1 inv=0.0
+  FAIL [BOSS] phase shift emits a radial ring (>=14 bolts) :: ebullets=0
+  FAIL [BOSS] phase 2 sustains its double spiral + rings + fan (>22 bolts / 2s) :: shots=5
+  FAIL [BOSS] 32% HP -> phase 3 with a shift shield :: 
+  FAIL [BOSS] phase 3 shift emits a 20-bolt ring :: ebullets=4
+  FAIL [BOSS] phase 3 fires faster than phase 2 :: p2=5 p3=5 per 2s
+  FAIL [FLOW] 8 wave clears, 8 upgrades, 2 boss phases :: clears=8 upgrades=8 phases=0
+  pilot full run: victory wave=9 kills=156 score=8730 hp=60.2 time=220.98s grade=A
+VERIFY SUMMARY: 149/156 checks passed -> verdict=REJECT (STATIC 17/17,CONTRACT 7/7,BOOT 9/9,CONTROLS 7/7,WEAPONS 13/13,HEAT 9/9,DASH 9/9,SURGE 9/9,SCORE 7/7,UPGRADES 18/18,ENEMIES 14/14,BOSS 9/15,FLOW 20/21,HARNESS 1/1)
+

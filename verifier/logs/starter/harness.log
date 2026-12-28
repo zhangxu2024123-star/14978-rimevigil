@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+VERIFY_JSON:{"checks":[{"detail":"scripts/arena_core.gd is missing","group":"CONTRACT","name":"core script exists","ok":false}],"fatal":"scripts/arena_core.gd is missing","notes":{}}

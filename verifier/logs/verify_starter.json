@@ -1,0 +1,147 @@
+{
+ "order": 14978,
+ "title": "RIMEVIGIL",
+ "candidate": "/home/ops/b2_20261228_pm/14978_work/starter",
+ "verdict": "REJECT",
+ "ok": 15,
+ "total": 19,
+ "passed": false,
+ "groups": {
+  "STATIC": {
+   "ok": 15,
+   "total": 17
+  },
+  "CONTRACT": {
+   "ok": 0,
+   "total": 1
+  },
+  "HARNESS": {
+   "ok": 0,
+   "total": 1
+  }
+ },
+ "godot_version": "4.8.stable.official.6b1d9928d",
+ "godot_bin": "/home/ops/tools/godot48/Godot_v4.8-stable_linux.x86_64",
+ "harness_fatal": "scripts/arena_core.gd is missing",
+ "harness_notes": {},
+ "render_skipped": true,
+ "duration_s": 0.86,
+ "harness_s": 0.73,
+ "generated_at": "2026-12-28T14:18:40.544231+00:00",
+ "checks": [
+  {
+   "group": "STATIC",
+   "name": "candidate project.godot exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "project targets Godot 4.8 + GL Compatibility + 1280x720",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "main scene is res://main.tscn",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "main.tscn exists and binds scripts/main.gd",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "core + presentation + autopilot scripts exist",
+   "ok": false,
+   "detail": "['scripts/arena_core.gd', 'scripts/autopilot.gd']"
+  },
+  {
+   "group": "STATIC",
+   "name": "scripts carry real implementation (core>30KB, main>40KB, autopilot>4KB)",
+   "ok": false,
+   "detail": "{'scripts/arena_core.gd': 0, 'scripts/main.gd': 3655, 'scripts/autopilot.gd': 0}"
+  },
+  {
+   "group": "STATIC",
+   "name": "all 16 original WAV streams are present",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "audio/PROVENANCE.txt documents original synthesis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": ">=16 WAV files are valid RIFF/WAVE",
+   "ok": true,
+   "detail": "16"
+  },
+  {
+   "group": "STATIC",
+   "name": "no network / process / shell calls in GDScript",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "all art/fonts are procedural (no raster/font/audio-other than WAV assets)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "no third-party addons / GDExtension / plugins",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "candidate project contains no test/verifier scripts of its own",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "GDScript sources are ASCII-only (system fallback font safe)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "candidate does not reference verifier/test helpers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "STATIC",
+   "name": "package docs present (README/PROBLEM/ENVIRONMENT/RIGHTS/CHANGES/HANDOFF/PLAYTEST_RUBRIC/SHA256SUMS)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "group": "STATIC",
+   "name": "SHA256SUMS.txt lists >= 40 hashed files",
+   "ok": true,
+   "detail": "81"
+  },
+  {
+   "group": "CONTRACT",
+   "name": "core script exists",
+   "ok": false,
+   "detail": "scripts/arena_core.gd is missing"
+  },
+  {
+   "group": "HARNESS",
+   "name": "harness completed without a fatal contract error",
+   "ok": false,
+   "detail": "scripts/arena_core.gd is missing"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+ok 1 - main.tscn loads
+RIMEVIGIL boot v1.0.0 seed=14978 mode=human
+ok 2 - scene creates a simulation core
+ok 3 - scene boots on the title screen
+ok 4 - auto pilot is OFF by default
+ok 5 - 16 original WAV streams loaded at boot
+ok 6 - music + surge streams present
+ok 7 - ENTER on title starts a run (state combat, wave 1)
+ok 8 - new run starts with 100 HP / 0 score
+ok 9 - scene _process steps the core and wave 1 spawns enemies
+ok 10 - holding D moves the player right through _input/_process
+ok 11 - mouse motion updates the aim point
+ok 12 - left mouse button press sets fire=held
+ok 13 - holding LMB fires PULSE rounds
+ok 14 - bullets exist / hit after firing
+ok 15 - mouse release stops fire
+ok 16 - key 2 switches to SCATTER COIL
+ok 17 - key 1 switches back to PULSE CARBINE
+ok 18 - key 3 switches to LANCE RAIL
+ok 19 - R starts a manual reload
+ok 20 - reload completes through scene ticks
+ok 21 - SPACE triggers a dash with cooldown
+ok 22 - SHIFT spends 100 entropy on THERMAL SURGE and grants FLARE
+ok 23 - ESC pauses
+ok 24 - paused scene does not advance run_time
+ok 25 - ESC resumes
+ok 26 - run_time advances after resuming
+ok 27 - clearing wave 1 opens the 3-card upgrade screen
+ok 28 - key 1 picks card 1, wave 2 starts
+ok 29 - offer is cleared after picking
+ok 30 - second upgrade screen opens
+ok 31 - clicking card 2 picks it and starts wave 3
+ok 32 - a lethal enemy bullet produces state=defeat
+ok 33 - defeat result summary has no grade
+ok 34 - R on the defeat screen restarts a clean run
+ok 35 - restart clears upgrades and enemies
+ok 36 - victory probe spawns the Hoarfrost
+ok 37 - shooting the boss dead produces state=victory
+ok 38 - victory has a letter grade
+ok 39 - victory kill recorded
+ok 40 - R on the victory screen starts a fresh run
+ok 41 - second run can also be defeated
+ok 42 - ENTER on the defeat screen returns to title
+ok 43 - ENTER on title starts again after returning
+ok 44 - human input path still keeps autopilot OFF
+ok 45 - paused before restart
+ok 46 - R while paused restarts the run and unpauses
+# pass 46 / # fail 0
+SCENE_TESTS_DONE passed=46 failed=0
+WARNING: 20 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)

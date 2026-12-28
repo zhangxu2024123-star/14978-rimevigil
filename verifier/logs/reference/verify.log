@@ -1,0 +1,19 @@
+RIMEVIGIL 14978 verifier -> candidate=/home/ops/b2_20261228_pm/14978_work/reference
+godot: 4.8.stable.official.6b1d9928d
+  group STATIC     17 /  17 ok
+  group CONTRACT    7 /   7 ok
+  group BOOT        9 /   9 ok
+  group CONTROLS    7 /   7 ok
+  group WEAPONS    13 /  13 ok
+  group HEAT        9 /   9 ok
+  group DASH        9 /   9 ok
+  group SURGE       9 /   9 ok
+  group SCORE       7 /   7 ok
+  group UPGRADES   18 /  18 ok
+  group ENEMIES    14 /  14 ok
+  group BOSS       15 /  15 ok
+  group FLOW       21 /  21 ok
+  group RENDER     12 /  12 ok
+  group HARNESS     1 /   1 ok
+  pilot full run: victory wave=9 kills=158 score=8872 hp=59.4 time=227.07s grade=A
+VERIFY SUMMARY: 168/168 checks passed -> verdict=ACCEPT (STATIC 17/17,CONTRACT 7/7,BOOT 9/9,CONTROLS 7/7,WEAPONS 13/13,HEAT 9/9,DASH 9/9,SURGE 9/9,SCORE 7/7,UPGRADES 18/18,ENEMIES 14/14,BOSS 15/15,FLOW 21/21,RENDER 12/12,HARNESS 1/1)

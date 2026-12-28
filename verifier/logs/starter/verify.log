@@ -1,0 +1,10 @@
+RIMEVIGIL 14978 verifier -> candidate=/home/ops/b2_20261228_pm/14978_work/starter
+godot: 4.8.stable.official.6b1d9928d
+  group STATIC     15 /  17 ok
+  group CONTRACT    0 /   1 ok
+  group HARNESS     0 /   1 ok
+  FAIL [STATIC] core + presentation + autopilot scripts exist :: ['scripts/arena_core.gd', 'scripts/autopilot.gd']
+  FAIL [STATIC] scripts carry real implementation (core>30KB, main>40KB, autopilot>4KB) :: {'scripts/arena_core.gd': 0, 'scripts/main.gd': 3655, 'scripts/autopilot.gd': 0}
+  FAIL [CONTRACT] core script exists :: scripts/arena_core.gd is missing
+  FAIL [HARNESS] harness completed without a fatal contract error :: scripts/arena_core.gd is missing
+VERIFY SUMMARY: 15/19 checks passed -> verdict=REJECT (STATIC 15/17,CONTRACT 0/1,HARNESS 0/1)

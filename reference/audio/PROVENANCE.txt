@@ -1,0 +1,33 @@
+RIMEVIGIL (order 14978) - AUDIO PROVENANCE
+===========================================
+
+All 16 WAV files in this directory are ORIGINAL procedural synthesis written for
+this order. They contain no recorded samples, no third-party audio, no AI audio,
+and no licensed sound libraries.
+
+Generator: tools/gen_audio.py  (sha256 719c8206a9f9b49c62bcb115166c75b89f34b0910767892ce2bcc3e5a09308fe)
+           pure Python 3 standard library only (wave, math, random, struct)
+Command  : python3 tools/gen_audio.py audio
+Format   : mono / 22050 Hz / 16-bit PCM WAV
+License  : original work, released for AI training, evaluation and modification
+           (see RIGHTS.md at the package root)
+
+SHA-256 per file:
+  5377bf3dc8addb09184694b4ed79554eb1d35ddc1678fe4b1924e0344318bf5d  music_hearth.wav
+  19ba3e813930ed56d77358a12eff74580fb29c8ffdca88f45005dd30a6dba8a4  sfx_boss_phase.wav
+  5e1351041944f08c0db1c9fdedaa285457e4986d1c45a886a00ff2460a249b44  sfx_click.wav
+  d48def632e9b50a0aaf578597d0e9e7e53da084c74e4366a12ebec32f5e3cbcf  sfx_dash.wav
+  fca34423689e5615e380d87d7ad54e710e2dbbcc05605bb1e430e84eb218fa4c  sfx_defeat.wav
+  932840593d1e5850822723871539366403a5f2bb8b70e95a730e6a4624f8576a  sfx_hit.wav
+  b56f602f9971a9d56b1da76899ff8d9b92055234d58f2e7a48c3b009106d54e7  sfx_hurt.wav
+  28f29ffb2fd110b789f35565bdb5c5d9e3adfb68f04726c49edbed9f29a468d2  sfx_kill.wav
+  5d6583538574c63af4929c40914cf16ea81de4fa32b621a6952ea18ec9bb0c3a  sfx_lance.wav
+  26bb1ee10957298c4ce574134ceefb4f00da5ed8cfff2f2153623c272e4c904c  sfx_overheat.wav
+  d251d4363df49e6e0291f12707becd1379eaad14829bd376538c7bd77b13e693  sfx_pulse.wav
+  b2246007f6e7998a5e6f6472d7670dddf3816da8348736f2692fab913732417f  sfx_reload.wav
+  5f6206cc1d33d6eead59ef21a92cd9bad0b7c6a2433551854479865ef497baf4  sfx_scatter.wav
+  95f5dc1437531537d8896b381247a489044f26f0264b94a5e1a4d54724a2f317  sfx_surge.wav
+  ccb179bb725ddc370a2a30c7b1e37339e3fef4053b8d3512bef57b96365bddd2  sfx_upgrade.wav
+  53cc4a93bd28d59df3feb602445fdee33488cd001d2cb3e8e2586968cb9f24fa  sfx_victory.wav
+
+The same files are shipped in reference/audio and starter/audio.

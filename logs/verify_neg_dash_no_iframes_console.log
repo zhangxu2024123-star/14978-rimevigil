@@ -1,0 +1,25 @@
+RIMEVIGIL 14978 verifier -> candidate=/home/ops/b2_20261228_pm/14978_work/variants/generated/neg_dash_no_iframes
+godot: 4.8.stable.official.6b1d9928d
+  group STATIC     17 /  17 ok
+  group CONTRACT    7 /   7 ok
+  group BOOT        9 /   9 ok
+  group CONTROLS    7 /   7 ok
+  group WEAPONS    13 /  13 ok
+  group HEAT        9 /   9 ok
+  group DASH        8 /   9 ok
+  group SURGE       9 /   9 ok
+  group SCORE       7 /   7 ok
+  group UPGRADES   18 /  18 ok
+  group ENEMIES    14 /  14 ok
+  group BOSS       15 /  15 ok
+  group FLOW       16 /  21 ok
+  group HARNESS     1 /   1 ok
+  FAIL [DASH] dash i-frames ignore a point-blank bullet :: hp=70.0
+  FAIL [FLOW] verifier pilot completes the full run -> VICTORY :: state=defeat wave=9 hp=0.0 t=208.2
+  FAIL [FLOW] victory happens on wave 9 with the Hoarfrost dead :: 
+  FAIL [FLOW] 8 wave clears, 8 upgrades, 2 boss phases :: clears=8 upgrades=8 phases=1
+  FAIL [FLOW] full run shows real play: kills > 100, score > 0, HP > 0, time > 60s :: kills=152 score=7091 hp=0.0 t=208.2
+  FAIL [FLOW] full run grade is consistent with result_summary :: -
+  pilot full run: defeat wave=9 kills=152 score=7091 hp=0.0 time=208.23s grade=-
+VERIFY SUMMARY: 150/156 checks passed -> verdict=REJECT (STATIC 17/17,CONTRACT 7/7,BOOT 9/9,CONTROLS 7/7,WEAPONS 13/13,HEAT 9/9,DASH 8/9,SURGE 9/9,SCORE 7/7,UPGRADES 18/18,ENEMIES 14/14,BOSS 15/15,FLOW 16/21,HARNESS 1/1)
+

@@ -1,0 +1,67 @@
+{
+  "audio_play_calls": 1608,
+  "audio_streams_loaded": 16,
+  "auto_pilot": true,
+  "defeat": {
+    "best_combo": 0,
+    "grade": "-",
+    "hp": 0.0,
+    "kills": 0,
+    "max_hp": 100.0,
+    "score": 0,
+    "state": "defeat",
+    "time": 13.02,
+    "upgrades": [],
+    "wave": 1,
+    "wave_name": "FIRST FROST"
+  },
+  "engine": "4.8-stable (official)",
+  "note": "Screens captured from the real running viewport (Xvfb+llvmpipe). Gameplay/upgrade/boss/victory run by the built-in AUTO-PILOT; defeat/retry from a new run with no pilot input; retry uses the same _begin_run() path as the R key.",
+  "playfield": "1280x720",
+  "retry": {
+    "hp": 100.0,
+    "kills": 0,
+    "score": 0,
+    "state": "combat",
+    "wave": 1
+  },
+  "seed": 14978,
+  "shot_count": 12,
+  "shots": [
+    "01_title.png",
+    "02_wave1_combat.png",
+    "03_upgrade_screen.png",
+    "04_wave3_combat.png",
+    "05_wave6_combat.png",
+    "06_wave8_swarm.png",
+    "07_boss_phase1.png",
+    "08_boss_phase2.png",
+    "09_boss_phase3.png",
+    "10_victory.png",
+    "11_defeat.png",
+    "12_retry_after_defeat.png"
+  ],
+  "sim_time_total": 106.21,
+  "victory": {
+    "best_combo": 16,
+    "grade": "A",
+    "hp": 59.4,
+    "kills": 158,
+    "max_hp": 150.0,
+    "score": 8872,
+    "state": "victory",
+    "time": 227.07,
+    "upgrades": [
+      "overclocked_chamber",
+      "scatter_affinity",
+      "servo_kick",
+      "cryo_lattice",
+      "reinforced_plating",
+      "reinforced_plating",
+      "rail_affinity",
+      "cryo_lattice"
+    ],
+    "wave": 9,
+    "wave_name": "THE HOARFATHER"
+  }
+}

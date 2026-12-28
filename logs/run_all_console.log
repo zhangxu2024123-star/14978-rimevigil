@@ -1,0 +1,14 @@
+== test_core.gd ==
+test_core exit=0
+ok 152 - goto_title returns to title
+# pass 152 / # fail 0
+CORE_TESTS_DONE passed=152 failed=0
+== test_scene.gd ==
+test_scene exit=0
+SCENE_TESTS_DONE passed=46 failed=0
+WARNING: 20 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+== starter smoke ==
+starter smoke exit=0
+RIMEVIGIL starter shell v0 (INCOMPLETE) - placeholder only, no game rules
+ALL_SUITE_DONE ok
